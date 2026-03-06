@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "733394792276",
+    "project_id": "ges--sports",
+    "storage_bucket": "ges--sports.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:733394792276:android:5ee0876469603d81d2e2c1",
+        "android_client_info": {
+          "package_name": "com.example.ejemplo_widget_basic"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDeyNWGyM1XfIrVZVmag5iCSadKl29Yy6E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

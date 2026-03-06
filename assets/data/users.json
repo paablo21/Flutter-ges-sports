@@ -1,0 +1,26 @@
+[
+    {
+        "id": "user_3",
+        "nombre": "John Doe",
+        "rol": "admin",
+        "image": "user_3.png",
+        "colorfondo": 4325376,
+        "activo": true
+    },
+    {
+        "id": "user_4",
+        "nombre": "Jane Smith",
+        "rol": "user",
+        "image": "user_4.png",
+        "colorfondo": 4325376,
+        "activo": false
+    },
+    {
+        "id": "user_5",
+        "nombre": "Alice Johnson",
+        "rol": "user",
+        "image": "user_5.png",
+        "colorfondo": 4325376,
+        "activo": true
+    }
+]
